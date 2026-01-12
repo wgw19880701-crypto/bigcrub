@@ -1,0 +1,7 @@
+{
+  "name": "AI Visionary Art Educator Dashboard",
+  "description": "A comprehensive curriculum management system for creative art educators focusing on 'Nature and Urban Space Reconstruction under AI Vision'.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
